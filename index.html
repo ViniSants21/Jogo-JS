@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo de Tecnologias da Informação</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header>
+    <h1>Jogo: Classifique as Tecnologias da Informação</h1>
+    <div class="nivel">
+      <label for="nivelSelect">Nível:</label>
+      <select id="nivelSelect">
+        <option value="facil">Fácil</option>
+        <option value="medio">Médio</option>
+        <option value="dificil">Difícil</option>
+      </select>
+      <button id="iniciarBtn">Iniciar</button>
+      <button id="reiniciarBtn">Reiniciar</button>
+    </div>
+    <div class="status">
+      <p>Pontuação: <span id="pontuacao">100</span></p>
+      <p>Tempo: <span id="timer">60</span>s</p>
+      <div class="barra-pontuacao"><div id="barra"></div></div>
+    </div>
+  </header>
+
+  <main>
+    <section id="itensContainer" class="itens"></section>
+    <section class="categorias">
+      <div class="categoria" data-categoria="linguagem"><h2>Linguagens de Programação</h2></div>
+      <div class="categoria" data-categoria="framework"><h2>Frameworks / Bibliotecas</h2></div>
+      <div class="categoria" data-categoria="banco_relacional"><h2>Banco de Dados Relacional</h2></div>
+      <div class="categoria" data-categoria="banco_nao_relacional"><h2>Banco de Dados Não Relacional</h2></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Jogo de TI</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
